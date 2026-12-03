@@ -1,8 +1,8 @@
 {
   "name": "alethia",
-  "description": "Alethia design system, docs authoring bar (Diátaxis + Vale) and threat-surface security review.",
+  "description": "Alethia docs authoring bar (Diátaxis + Vale) and threat-surface security review.",
   "author": { "name": "Alethia Labs", "url": "https://alethialabs.io" },
   "homepage": "https://github.com/alethialabs-io/skills",
   "repository": "https://github.com/alethialabs-io/alethialabs",
-  "keywords": ["alethia", "kubernetes", "design-system", "docs", "security-review"]
+  "keywords": ["alethia", "kubernetes", "docs", "security-review"]
 }

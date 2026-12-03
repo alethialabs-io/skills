@@ -11,7 +11,6 @@ in the main repository, so open issues and PRs there.
 
 | Skill | What it does |
 | --- | --- |
-| `alethia-design` | Use this skill to generate well-branded interfaces and assets for Alethia Labs and its product Alethia (a multi-cloud Kubernetes control plane), for production or throwaway prototypes/mocks |
 | `alethia-docs` | Author or review Alethia's user-facing docs (apps/docs, Fumadocs MDX) to a consistent bar — Diátaxis structure, plain-language prose (STE-informed), canonical terminology, and the Vale lint |
 | `alethia-security-review` | Review a change against Alethia's real threat surface — keyless/no-key-leakage, ReBAC authz, Postgres RLS tenant isolation, the untrusted BYO-IaC sandbox + state proxy, secret handling, the open-core ee/ boundary, and the runner's mint-bind/receipt signing |
 

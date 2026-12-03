@@ -1,12 +1,12 @@
 {
   "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
   "name": "alethia",
-  "description": "Claude Code skills from Alethia Labs: the Alethia design system, docs bar and security review.",
+  "description": "Claude Code skills from Alethia Labs: the Alethia docs bar and security review.",
   "owner": { "name": "Alethia Labs", "url": "https://alethialabs.io" },
   "plugins": [
     {
       "name": "alethia",
-      "description": "Alethia design system, docs authoring bar (Diátaxis + Vale) and threat-surface security review.",
+      "description": "Alethia docs authoring bar (Diátaxis + Vale) and threat-surface security review.",
       "source": "./plugins/alethia",
       "category": "development",
       "homepage": "https://github.com/alethialabs-io/skills"
